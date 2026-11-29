@@ -1,0 +1,5 @@
+# Pretty URLs for case studies (existing *.html links still work as static files)
+/projects/orbit-recap       /projects/orbit-recap.html        200
+/projects/catch-tower       /projects/catch-tower.html        200
+/projects/telemetry-deck    /projects/telemetry-deck.html     200
+/projects/ochre-1           /projects/ochre-1.html            200

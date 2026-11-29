@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="AI-generated wireframe of the booster-catch core loop">
+<rect width="600" height="340" fill="#f4f1ea"/>
+<g fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 300h560"/>
+  <rect x="420" y="80" width="30" height="220" fill="#d9d3c7"/>
+  <rect x="360" y="156" width="52" height="8" fill="#d9d3c7"/>
+  <rect x="458" y="156" width="22" height="8" fill="#d9d3c7"/>
+  <rect x="300" y="60" width="16" height="80" fill="#d9d3c7" transform="rotate(10 308 100)"/>
+  <path d="M308 60 C250 20 120 30 80 60" stroke-dasharray="5 6"/>
+</g>
+<text x="40" y="118" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#222">arc in → kill H speed → drop between arms</text>
+<text x="40" y="250" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#222">HUD: speed turns orange if too fast</text>
+</svg>

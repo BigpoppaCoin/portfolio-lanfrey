@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="ARRIVE — fictional OCHRE-1 poster">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a4b"/><stop offset="1" stop-color="#5a1d12"/></linearGradient></defs>
+<rect width="600" height="900" fill="url(#bg)"/><circle cx="420" cy="260" r="46" fill="#ffe2c4" opacity=".8"/><path d="M0 600 L120 520 L210 560 L330 470 L460 540 L600 480 V900 H0Z" fill="#8a2f1a"/><path d="M0 660 L150 610 L300 650 L450 600 L600 640 V900 H0Z" fill="#5a1d12"/><g transform="translate(300 560)"><path d="M0-150 L18-110 V0 H-18 V-110Z" fill="#f4efe9"/><path d="M-18 -10 L-44 22 M18 -10 L44 22" stroke="#f4efe9" stroke-width="6"/><ellipse cx="0" cy="26" rx="80" ry="10" fill="#3a120a" opacity=".6"/></g><g fill="#ffd2b0" opacity=".5"><circle cx="210" cy="580" r="3"/><circle cx="390" cy="590" r="2"/><circle cx="250" cy="600" r="2.5"/></g>
+<text x="44" y="96" font-family="monospace" font-size="18" letter-spacing="6" fill="#ff7a45">OCHRE-1 · 03 / LANDING</text>
+<text x="44" y="760" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="74" fill="#f4efe9" letter-spacing="-1">ARRIVE</text>
+<text x="44" y="806" font-family="Arial,sans-serif" font-size="20" fill="#d9cfc5">Touchdown at dawn. Cargo first, crews next.</text>
+<text x="44" y="862" font-family="monospace" font-size="12" letter-spacing="2" fill="#9a8f86">FAN CONCEPT · NOT AFFILIATED WITH ANY SPACE AGENCY OR COMPANY</text>
+</svg>
